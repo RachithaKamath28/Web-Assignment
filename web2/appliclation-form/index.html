@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons for calendar + dropdown -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="outer-box">
+    <div class="form-card">
+
+        <div class="form-header">
+            <h2>Online Registration Form</h2>
+            <p>Please fill out all required fields</p>
+        </div>
+
+        <form action="submit.php" method="POST">
+
+            <label>Full Name *</label>
+            <input type="text" name="fullname" required>
+
+            <label>Email Address *</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number *</label>
+            <input type="text" name="phone" required>
+
+            <label>Date of Birth *</label>
+            <div class="input-icon">
+                <input type="date" name="dob" required>
+                <i class="fa-regular fa-calendar"></i>
+            </div>
+
+            <label>Gender *</label>
+            <div class="inline-options">
+                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+
+            <label>Address *</label>
+            <textarea name="address" required></textarea>
+
+            <label>Country *</label>
+            <div class="input-icon">
+                <select name="country" required>
+                    <option value="">Select Country</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                    <option>Canada</option>
+                    <option>Other</option>
+                </select>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <label>Course *</label>
+            <div class="input-icon">
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option>B.E/B.Tech</option>
+                    <option>BCOM</option>
+                    <option>BA</option>
+                    <option>M.Tech</option>
+                </select>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <label>Hobbies</label>
+            <div class="inline-options">
+                <label><input type="checkbox" name="hobbies[]" value="Sports"> Sports</label>
+                <label><input type="checkbox" name="hobbies[]" value="Music"> Music</label>
+                <label><input type="checkbox" name="hobbies[]" value="Reading"> Reading</label>
+                <label><input type="checkbox" name="hobbies[]" value="Technology"> Technology</label>
+            </div>
+
+            <label>Additional Comments</label>
+            <textarea name="comments"></textarea>
+
+            <button type="submit" class="submit-btn">Submit Registration</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
